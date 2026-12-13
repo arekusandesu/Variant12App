@@ -18,13 +18,16 @@ public class AppDbContext : DbContext
     {
     }
 
+    /// <summary>Полный путь к файлу базы данных приложения.</summary>
+    public static string DatabasePath => Path.Combine(AppContext.BaseDirectory, DatabaseFileName);
+
     public DbSet<Plant> Plants => Set<Plant>();
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
         if (!optionsBuilder.IsConfigured)
         {
-            optionsBuilder.UseSqlite($"Data Source={DatabaseFileName}");
+            optionsBuilder.UseSqlite($"Data Source={DatabasePath}");
         }
     }
 
