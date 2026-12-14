@@ -34,7 +34,7 @@ public class PlantCard : UserControl
         _titleFont = new Font(Font, FontStyle.Bold);
 
         Name = nameof(PlantCard);
-        Size = new Size(620, 118);
+        Size = new Size(620, 125);
         MinimumSize = new Size(320, 118);
         Margin = new Padding(0, 0, 0, 8);
         Padding = new Padding(10);

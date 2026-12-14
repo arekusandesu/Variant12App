@@ -32,7 +32,7 @@ public class PlantEditForm : Form
         MaximizeBox = false;
         MinimizeBox = false;
         ShowInTaskbar = false;
-        ClientSize = new Size(420, 250);
+        ClientSize = new Size(420, 260);
         Font = new Font("Segoe UI", 9F);
 
         _nameBox = new TextBox
